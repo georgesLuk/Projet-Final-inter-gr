@@ -16,6 +16,7 @@
   <ItemGroup>
     <None Remove="Activités\ActivitesPage.xaml" />
     <None Remove="Activités\AjouterActivitePage.xaml" />
+    <None Remove="Activités\DetailsActivitePage.xaml" />
     <None Remove="Activités\ModifierActivitePage.xaml" />
   </ItemGroup>
 
@@ -44,6 +45,11 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Activités\DetailsActivitePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
   </ItemGroup>
   <ItemGroup>
     <Page Update="Activités\AjouterActivitePage.xaml">
