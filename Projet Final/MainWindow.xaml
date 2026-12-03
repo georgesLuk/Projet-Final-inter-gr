@@ -13,13 +13,83 @@
         <MicaBackdrop />
     </Window.SystemBackdrop>
 
-    <Grid>
-        <StackPanel>
-            <TextBlock
-                Margin="10"
-                FontSize="24"
-                FontWeight="Bold"
-                Text="Bienvenue dans le projet final!" />
-        </StackPanel>
-    </Grid>
+    <NavigationView
+        x:Name="NavView"
+        CompactModeThresholdWidth="700"
+        ExpandedModeThresholdWidth="1000"
+        IsBackButtonVisible="Collapsed"
+        IsSettingsVisible="False"
+        PaneDisplayMode="Left">
+
+        <NavigationView.MenuItems>
+
+            <NavigationViewItem
+                Content="Accueil"
+                Icon="Home"
+                Tag="Accueil" />
+
+            <NavigationViewItem
+                Content="Activités"
+                Icon="Library"
+                Tag="Activites">
+
+                <NavigationViewItem.MenuItems>
+
+                    <NavigationViewItem Content="Liste des activités" Tag="ListeActivites" />
+
+                    <NavigationViewItem Content="Ajouter une activité" Tag="AjouterActivite" />
+
+                </NavigationViewItem.MenuItems>
+
+            </NavigationViewItem>
+
+            <NavigationViewItem
+                Content="Adhérents"
+                Icon="Contact"
+                Tag="Adherents">
+
+                <NavigationViewItem.MenuItems>
+
+                    <NavigationViewItem Content="Liste des adhérents" Tag="ListeAdherents" />
+
+                    <NavigationViewItem Content="Ajouter un adhérent" Tag="AjouterAdherent" />
+
+                </NavigationViewItem.MenuItems>
+
+            </NavigationViewItem>
+
+            <NavigationViewItem
+                Content="Séances"
+                Icon="Calendar"
+                Tag="Seances" />
+
+            <NavigationViewItem
+                Content="Statistiques"
+                Icon="Favorite"
+                Tag="Statistiques" />
+
+            <NavigationViewItem
+                Content="Export CSV"
+                Icon="Save"
+                Tag="Export" />
+
+        </NavigationView.MenuItems>
+
+        <NavigationView.FooterMenuItems>
+
+            <NavigationViewItem
+                Content="Administrateurs"
+                Icon="Admin"
+                Tag="Admin" />
+
+            <NavigationViewItem
+                Content="Déconnexion"
+                Icon="LeaveChat"
+                Tag="Deconnexion" />
+
+        </NavigationView.FooterMenuItems>
+
+        <Frame x:Name="MainFrame" />
+
+    </NavigationView>
 </Window>
