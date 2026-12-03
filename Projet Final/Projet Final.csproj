@@ -18,6 +18,10 @@
     <None Remove="Activités\AjouterActivitePage.xaml" />
     <None Remove="Activités\DetailsActivitePage.xaml" />
     <None Remove="Activités\ModifierActivitePage.xaml" />
+    <None Remove="Seance\AjouterSeancePage.xaml" />
+    <None Remove="Seance\DetailsSeancePage.xaml" />
+    <None Remove="Seance\ModifierSeancePage.xaml" />
+    <None Remove="Seance\SeancesPage.xaml" />
   </ItemGroup>
 
   <ItemGroup>
@@ -47,6 +51,21 @@
     <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
   </ItemGroup>
   <ItemGroup>
+    <Page Update="Seance\SeancesPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Seance\DetailsSeancePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Seance\ModifierSeancePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
     <Page Update="Activités\DetailsActivitePage.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
@@ -63,6 +82,11 @@
   </ItemGroup>
   <ItemGroup>
     <Page Update="Activités\ActivitesPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Seance\AjouterSeancePage.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>

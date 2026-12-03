@@ -18,7 +18,7 @@
         BackRequested="NavView_BackRequested"
         CompactModeThresholdWidth="700"
         ExpandedModeThresholdWidth="1000"
-        IsBackButtonVisible="Collapsed"
+        IsBackButtonVisible="Visible"
         IsSettingsVisible="False"
         ItemInvoked="NavView_ItemInvoked"
         PaneDisplayMode="Left">
@@ -67,7 +67,21 @@
             <NavigationViewItem
                 Content="Séances"
                 Icon="Calendar"
-                Tag="Seances" />
+                Tag="Seances">
+
+                <NavigationViewItem.MenuItems>
+
+                    <NavigationViewItem Content="Liste des séances" Tag="ListeSeances" />
+
+                    <NavigationViewItem Content="Ajouter une séance" Tag="AjouterSeance" />
+
+                    <NavigationViewItem Content="Modifier une séance" Tag="ModifierSeance" />
+
+                    <NavigationViewItem Content="Détails d'une séance" Tag="DetailsSeance" />
+
+                </NavigationViewItem.MenuItems>
+
+            </NavigationViewItem>
 
             <NavigationViewItem
                 Content="Statistiques"

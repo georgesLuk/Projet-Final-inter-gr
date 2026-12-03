@@ -6,6 +6,7 @@ using Microsoft.UI.Xaml.Input;
 using Microsoft.UI.Xaml.Media;
 using Microsoft.UI.Xaml.Navigation;
 using Projet_Final.Activités;
+using Projet_Final.Seance;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -77,6 +78,39 @@ namespace Projet_Final
                             mainFrame.Navigate(typeof(DetailsActivitePage));
                         }
                         break;
+
+
+                    case "Seances":
+                        if (mainFrame.CurrentSourcePageType != typeof(SeancesPage))
+                        {
+                            mainFrame.Navigate(typeof(SeancesPage));
+                        }
+                        break;
+                    case "ListeSeances":
+                        if (mainFrame.CurrentSourcePageType != typeof(SeancesPage))
+                        {
+                            mainFrame.Navigate(typeof(SeancesPage));
+                        }
+                        break;
+                    case "AjouterSeance":
+                        if (mainFrame.CurrentSourcePageType != typeof(AjouterSeancePage))
+                        {
+                            mainFrame.Navigate(typeof(AjouterSeancePage));
+                        }
+                        break;
+                    case "ModifierSeance":
+                        if (mainFrame.CurrentSourcePageType != typeof(ModifierSeancePage))
+                        {
+                            mainFrame.Navigate(typeof(ModifierSeancePage));
+                        }
+                        break;
+                    case "DetailsSeance":
+                        if (mainFrame.CurrentSourcePageType != typeof(DetailsSeancePage))
+                        {
+                            mainFrame.Navigate(typeof(DetailsSeancePage));
+                        }
+                        break;
+
                 }
             }
         }

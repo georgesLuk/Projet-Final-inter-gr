@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Page
+    x:Class="Projet_Final.Seance.SeancesPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="using:Projet_Final.Seance"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d">
+
+    <ScrollViewer>
+
+        <StackPanel Margin="20">
+
+            <TextBlock
+                Margin="0,0,0,20"
+                FontSize="28"
+                FontWeight="Bold"
+                Text="Liste des séances" />
+
+            <Border
+                Margin="0,0,0,10"
+                Padding="15"
+                BorderBrush="Gray"
+                BorderThickness="1"
+                CornerRadius="10">
+
+                <StackPanel>
+
+                    <TextBlock
+                        FontSize="18"
+                        FontWeight="Bold"
+                        Text="Escalade" />
+
+                    <TextBlock Text="15 mars 2027 - 18h00" />
+
+                    <TextBlock Text="Places disponibles : 20" />
+
+                    <StackPanel Margin="0,10,0,0" Orientation="Horizontal">
+
+                        <Button Width="80" Content="Détails" />
+
+                        <Button
+                            Width="80"
+                            Margin="10,0"
+                            Content="Modifier" />
+
+                        <Button Width="90" Content="Supprimer" />
+
+                    </StackPanel>
+
+                </StackPanel>
+
+            </Border>
+
+        </StackPanel>
+
+    </ScrollViewer>
+</Page>
