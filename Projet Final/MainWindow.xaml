@@ -15,12 +15,10 @@
 
     <NavigationView
         x:Name="NavView"
-        BackRequested="NavView_BackRequested"
         CompactModeThresholdWidth="700"
         ExpandedModeThresholdWidth="1000"
-        IsBackButtonVisible="Visible"
+        IsBackButtonVisible="Collapsed"
         IsSettingsVisible="False"
-        ItemInvoked="NavView_ItemInvoked"
         PaneDisplayMode="Left">
 
         <NavigationView.MenuItems>
@@ -40,10 +38,6 @@
                     <NavigationViewItem Content="Liste des activités" Tag="ListeActivites" />
 
                     <NavigationViewItem Content="Ajouter une activité" Tag="AjouterActivite" />
-
-                    <NavigationViewItem Content="Modifier une activité" Tag="ModifierActivite" />
-
-                    <NavigationViewItem Content="Détails des activités" Tag="DetailsActivite" />
 
                 </NavigationViewItem.MenuItems>
 
@@ -67,21 +61,7 @@
             <NavigationViewItem
                 Content="Séances"
                 Icon="Calendar"
-                Tag="Seances">
-
-                <NavigationViewItem.MenuItems>
-
-                    <NavigationViewItem Content="Liste des séances" Tag="ListeSeances" />
-
-                    <NavigationViewItem Content="Ajouter une séance" Tag="AjouterSeance" />
-
-                    <NavigationViewItem Content="Modifier une séance" Tag="ModifierSeance" />
-
-                    <NavigationViewItem Content="Détails d'une séance" Tag="DetailsSeance" />
-
-                </NavigationViewItem.MenuItems>
-
-            </NavigationViewItem>
+                Tag="Seances" />
 
             <NavigationViewItem
                 Content="Statistiques"
@@ -109,7 +89,7 @@
 
         </NavigationView.FooterMenuItems>
 
-        <Frame x:Name="mainFrame" Navigated="mainFrame_Navigated" />
+        <Frame x:Name="MainFrame" />
 
     </NavigationView>
 </Window>
